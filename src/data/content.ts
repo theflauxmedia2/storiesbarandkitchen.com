@@ -9,6 +9,7 @@ export const nav = {
     { href: "/food-and-drinks", label: "Menu" },
     { href: "/events", label: "Events" },
     { href: "/gallery", label: "Gallery" },
+    ...(process.env.NEXT_PUBLIC_HAS_JOURNAL ? [{ href: "/blog", label: "Journal" }] : []),
     { href: "/contact", label: "Contact" },
   ],
   bookCta: { label: "Book a Table", href: "/contact#book-a-table" },
