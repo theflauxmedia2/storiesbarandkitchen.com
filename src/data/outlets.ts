@@ -24,6 +24,8 @@ export type Outlet = {
 
   address: string;
   landmark: string;
+  /** Coordinates of the outlet's Google listing (Maps lookup 2026-11-27), for structured data. */
+  geo: { lat: number; lng: number };
   phone: string;
   phoneDisplay: string;
   whatsapp: string;
@@ -58,6 +60,7 @@ export const outlets: Outlet[] = [
   {
     id: "hsr",
     slug: "hsr-layout",
+    geo: { lat: 12.9159532, lng: 77.632541 },
     name: "HSR Layout",
     shortName: "HSR Layout",
     nickname: "Stories HSR",
@@ -183,6 +186,7 @@ export const outlets: Outlet[] = [
   {
     id: "nagarbhavi",
     slug: "nagarbhavi",
+    geo: { lat: 12.9608867, lng: 77.5073648 },
     name: "Nagarbhavi",
     shortName: "Nagarbhavi",
     nickname: "Stories Nagarbhavi",
@@ -317,6 +321,7 @@ export const outlets: Outlet[] = [
   {
     id: "rajajinagar",
     slug: "rajajinagar",
+    geo: { lat: 13.0085549, lng: 77.5491036 },
     name: "Rajajinagar",
     shortName: "Rajajinagar",
     nickname: "Stories Rajajinagar",

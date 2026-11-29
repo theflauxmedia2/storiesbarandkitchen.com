@@ -16,6 +16,7 @@ function outletNode(outlet: (typeof outlets)[number]) {
       name: `${outlet.name}, Bengaluru`,
     },
     url: absoluteUrl(`/locations/${outlet.slug}`),
+    geo: { "@type": "GeoCoordinates", latitude: outlet.geo.lat, longitude: outlet.geo.lng },
     telephone: outlet.phone,
     email: outlet.email,
     priceRange: "$$",
@@ -122,12 +123,8 @@ export default function JsonLd() {
       ],
       priceRange: "$$",
       acceptsReservations: "True",
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.4",
-        bestRating: "5",
-        ratingCount: "40000",
-      },
+      // No aggregateRating: Google doesn't accept self-served ratings for local businesses (an unverified
+      // 4.4 / 40,000 was here). Real ratings live on each outlet's Google profile.
       address: {
         "@type": "PostalAddress",
         addressLocality: "Bengaluru",
