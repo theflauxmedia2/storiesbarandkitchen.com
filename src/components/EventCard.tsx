@@ -23,9 +23,11 @@ export default function EventCard({ event }: { event: EventItem }) {
 
       <div className="flex items-start justify-between gap-3">
         <p className="eyebrow eyebrow-plain text-[0.58rem]">{event.type}</p>
-        <span className="shrink-0 border border-line px-2.5 py-1 text-[0.55rem] uppercase tracking-[0.16em] text-muted">
-          {event.entry}
-        </span>
+        {event.entry && (
+          <span className="shrink-0 border border-line px-2.5 py-1 text-[0.55rem] uppercase tracking-[0.16em] text-muted">
+            {event.entry}
+          </span>
+        )}
       </div>
 
       <h3 className="mt-3 font-display text-2xl leading-tight text-foreground transition-colors group-hover:text-accent-bright md:text-[1.7rem]">
@@ -46,12 +48,14 @@ export default function EventCard({ event }: { event: EventItem }) {
           </dt>
           <dd>{event.date}</dd>
         </div>
-        <div className="flex gap-2">
-          <dt className="w-24 shrink-0 text-[0.62rem] uppercase tracking-[0.16em] text-muted/70">
-            Time
-          </dt>
-          <dd>{event.time}</dd>
-        </div>
+        {event.time && (
+          <div className="flex gap-2">
+            <dt className="w-24 shrink-0 text-[0.62rem] uppercase tracking-[0.16em] text-muted/70">
+              Time
+            </dt>
+            <dd>{event.time}</dd>
+          </div>
+        )}
         {event.featuring && (
           <div className="flex gap-2">
             <dt className="w-24 shrink-0 text-[0.62rem] uppercase tracking-[0.16em] text-muted/70">

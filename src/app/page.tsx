@@ -48,7 +48,7 @@ const marqueeItems = [
   "Live Music",
   "DJ Nights",
   "Cocktails",
-  "Karaoke",
+  "Match Screenings",
 ];
 
 const featuredDishes = dishes.filter((d) =>
@@ -63,12 +63,12 @@ const featuredDishes = dishes.filter((d) =>
 );
 
 const nightHighlights = [
-  "Live band performances",
-  "DJ-led party nights",
-  "Karaoke evenings",
-  "Sports screenings",
-  "Sundowner experiences",
-  "Festival celebrations",
+  "Bollywood DJ nights",
+  "Ladies Night on Wednesdays",
+  "Live performances at weekends",
+  "Every match on screen",
+  "Rooftop seating in Nagarbhavi",
+  "Birthday and group celebrations",
 ];
 
 export default function HomePage() {

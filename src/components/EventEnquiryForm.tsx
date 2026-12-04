@@ -143,7 +143,7 @@ export default function EventEnquiryForm({
       <div className="grid gap-5 md:grid-cols-2">
         <div>
           <label className="field-label" htmlFor="event-entertainment">Entertainment requirements</label>
-          <input id="event-entertainment" name="entertainment" className="field" placeholder="DJ, live music, karaoke…" />
+          <input id="event-entertainment" name="entertainment" className="field" placeholder="DJ, live music…" />
         </div>
         <div>
           <label className="field-label" htmlFor="event-seating">Seating requirements</label>

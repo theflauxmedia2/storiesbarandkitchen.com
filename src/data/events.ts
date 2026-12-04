@@ -4,74 +4,74 @@ export type EventItem = {
   description: string;
   outletSlug: string;
   date: string;
-  time: string;
+  time?: string;
   featuring?: string;
   genre?: string;
-  entry: string;
+  entry?: string;
   type: string;
   familyFriendly: boolean;
 };
 
-export const eventTypes = [
-  "Live Music",
-  "DJ Nights",
-  "Karaoke Nights",
-  "Sports Screenings",
-  "Themed Parties",
-  "Seasonal Events",
-  "Family Experiences",
-];
+export const eventTypes = ["DJ Nights", "Ladies Night", "Live Music", "Sports Screenings"];
 
-// TODO: replace with the real, current events calendar per outlet — this is
-// placeholder/sample data so the Events page has something real to render
-// and filter while the actual calendar is being put together.
+// The outlets' regular weekly nights, from the client-checked fact sheets (3 Dec 2026). Only what the client
+// confirmed: no prices, artists or start times unless given. One-off events (e.g. Nagarbhavi's 31 Dec DJ night) go here when announced.
 export const events: EventItem[] = [
   {
-    id: "sample-hsr-dj-saturday",
-    name: "Saturday DJ Night",
-    description: "Bollywood, commercial and retro hits with our resident DJ.",
+    id: "hsr-ladies-night",
+    name: "Ladies Night",
+    description: "The midweek night out at Stories HSR.",
     outletSlug: "hsr-layout",
-    date: "Every Saturday",
-    time: "9:00 PM onwards",
-    featuring: "Resident DJ",
-    genre: "Bollywood / Commercial",
-    entry: "Free Entry",
+    date: "Every Wednesday",
+    type: "Ladies Night",
+    familyFriendly: false,
+  },
+  {
+    id: "hsr-bollywood-dj",
+    name: "Bollywood DJ Night",
+    description: "Bollywood hits with the DJ to start the weekend.",
+    outletSlug: "hsr-layout",
+    date: "Every Friday",
+    genre: "Bollywood",
     type: "DJ Nights",
     familyFriendly: false,
   },
   {
-    id: "sample-hsr-sports",
-    name: "Weekend Sports Screening",
-    description: "Catch the big match on the big screen with food and drinks specials.",
+    id: "hsr-bollytech",
+    name: "Bollytech",
+    description: "Bollywood meets techno on Saturday night.",
     outletSlug: "hsr-layout",
-    date: "Every weekend (match days)",
-    time: "From kick-off",
-    entry: "Free Entry",
+    date: "Every Saturday",
+    time: "After 10 PM",
+    genre: "Bollytech",
+    type: "DJ Nights",
+    familyFriendly: false,
+  },
+  {
+    id: "nagarbhavi-live-weekends",
+    name: "Weekend Live Performances",
+    description: "Live performances at Stories Nagarbhavi, with open rooftop seating.",
+    outletSlug: "nagarbhavi",
+    date: "Every Saturday and Sunday",
+    type: "Live Music",
+    familyFriendly: true,
+  },
+  {
+    id: "rajajinagar-matches",
+    name: "Match Screenings",
+    description: "All matches are screened regularly at Stories Rajajinagar.",
+    outletSlug: "rajajinagar",
+    date: "On match days",
     type: "Sports Screenings",
     familyFriendly: true,
   },
   {
-    id: "sample-nagarbhavi-sunday-family",
-    name: "Sunday Family Experience",
-    description: "A relaxed Sunday programme with food, entertainment and activities for the whole family.",
-    outletSlug: "nagarbhavi",
-    date: "Every Sunday",
-    time: "1:00 PM – 4:00 PM",
-    entry: "Free Entry",
-    type: "Family Experiences",
-    familyFriendly: true,
-  },
-  {
-    id: "sample-rajajinagar-live-music",
-    name: "Friday Live Music",
-    description: "Live band performances to kick off the weekend.",
+    id: "rajajinagar-dj",
+    name: "DJ Nights",
+    description: "Regular DJ nights at Stories Rajajinagar.",
     outletSlug: "rajajinagar",
-    date: "Every Friday",
-    time: "8:30 PM onwards",
-    featuring: "Live Band",
-    genre: "Bollywood / Retro",
-    entry: "Cover charge applicable",
-    type: "Live Music",
+    date: "Usually on weekends",
+    type: "DJ Nights",
     familyFriendly: false,
   },
 ];

@@ -16,7 +16,7 @@ const genres = Array.from(
   new Set(events.map((e) => e.genre).filter((g): g is string => Boolean(g))),
 ).sort();
 
-const entryOptions = Array.from(new Set(events.map((e) => e.entry))).sort();
+const entryOptions = Array.from(new Set(events.flatMap((e) => (e.entry ? [e.entry] : [])))).sort();
 
 const artists = Array.from(
   new Set(events.map((e) => e.featuring).filter((a): a is string => Boolean(a))),

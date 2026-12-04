@@ -67,18 +67,18 @@ export const outlets: Outlet[] = [
     fullTitle: "Stories Bar & Kitchen – HSR Layout",
     tagline: "Good food, vibrant evenings and stories worth sharing.",
     blurb:
-      "A lively bar and restaurant in HSR Layout for relaxed lunches, after-work drinks, music nights and weekend celebrations.",
+      "A lively bar and restaurant in HSR Layout for relaxed lunches, after-work drinks, DJ nights and weekend celebrations.",
     indexBlurb:
-      "A lively multicuisine bar and restaurant in HSR Layout Sector 6 for food, cocktails, live music and celebrations.",
+      "A lively multicuisine bar and restaurant in HSR Layout Sector 6 for food, cocktails, DJ nights and celebrations.",
     suitableFor: [
       "Casual dining",
       "After-work drinks",
-      "Music nights",
+      "DJ nights",
       "Group celebrations",
     ],
     seoTitle: "Stories Bar and Kitchen HSR Layout | Bar, Pub & Restaurant",
     seoDescription:
-      "Stories HSR is a multicuisine bar and restaurant in HSR Layout Sector 6 with North Indian, Italian and Continental food, cocktails, live music and DJ nights. Open till 1 AM.",
+      "Stories HSR is a multicuisine bar and restaurant in HSR Layout Sector 6 with North Indian, Italian and Continental food, cocktails, DJ nights and sports screenings. Open till 1 AM.",
     seoKeywords: [
       "Stories Bar and Kitchen HSR Layout",
       "Stories HSR",
@@ -88,33 +88,34 @@ export const outlets: Outlet[] = [
       "bar and restaurant in HSR Layout",
       "multicuisine restaurant in HSR Layout",
       "restaurants in HSR Layout Sector 6",
-      "live music in HSR Layout",
+      "DJ nights in HSR Layout",
       "cocktails in HSR Layout",
       "birthday party restaurant in HSR Layout",
       "corporate party venue in HSR Layout",
     ],
     address:
-      "365, 365A & 366, Time Square, 6th Sector, HSR Layout, 5th Main Road, Ring Road (Service Road), HSR, Bangalore",
+      "365, 5th Main Road, Sector 6, HSR Layout, Bengaluru, Karnataka 560102",
     landmark: "",
     phone: "+918046809320",
     phoneDisplay: "080468 09320",
-    whatsapp: "+918046809320",
-    email: "hsr@storiesbarandkitchen.com",
+    whatsapp: "+919606954042",
+    email: "stories.hsr@eatrepeatindia.com",
     hours: "12 noon – 1 am daily",
     cuisines: ["North Indian", "Continental", "Italian"],
     instagram: "https://www.instagram.com/storiesbarandkitchen_hsr/",
     reservationUrl:
-      "https://widget.reservego.co/reserveOutlets/69bcd9150f2197fb3951dcb3",
+      "https://widget.reservego.co/reserveOutlets/69bcd9150f2197fb3951dcb3?source=9",
     introHeading: "Your Neighbourhood Bar and Restaurant in HSR Layout",
     introBody:
-      "Stories Bar & Kitchen, HSR Layout, is a lively multicuisine restaurant in HSR Layout, with a full bar, for relaxed lunches, after-work drinks, dinners with friends and weekend celebrations. Drop in for a casual afternoon meal, meet your colleagues after work or soak up the energy of our music nights — and with the kitchen and bar open till 1 AM every day, it is one of the easiest late-night restaurants in HSR Layout to settle into.",
+      "Stories Bar & Kitchen, HSR Layout, is a lively multicuisine restaurant in HSR Layout, with a full bar, for relaxed lunches, after-work drinks, dinners with friends and weekend celebrations. Drop in for a casual afternoon meal, meet your colleagues after work or soak up the energy of our DJ nights — and with the kitchen and bar open till 1 AM every day, it is one of the easiest late-night restaurants in HSR Layout to settle into.",
     aboutBody:
-      "Located at Time Square on 5th Main Road in HSR Layout Sector 6, Stories HSR is a casual dining restaurant with a bar that works for families, couples, friends and colleagues alike. Good ambience, comfortable seating and a menu of vegetarian and non-vegetarian food make it an easy lunch place, a date night restaurant or an evening hangout — with live music, DJ nights and karaoke on selected days. It is no surprise that many guests count it among the best bars in HSR Layout.",
+      "Located on 5th Main Road in HSR Layout Sector 6, Stories HSR is a casual dining restaurant with a bar that works for families, couples, friends and colleagues alike. Good ambience, comfortable seating and a menu of vegetarian and non-vegetarian food make it an easy lunch place, a date night spot for candlelight dinners or an evening hangout — with DJ nights every week and sports screenings on selected days. It is no surprise that many guests count it among the best bars in HSR Layout.",
     whatToExpect: [
       "Comfortable seating and good ambience",
       "Vegetarian and non-vegetarian food",
       "Cocktails, beers, spirits and mocktails",
-      "Live music and entertainment on selected days",
+      "Ladies Night on Wednesday, Bollywood DJ Night on Friday, Bollytech on Saturday",
+      "Parking space available",
       "Group dining arrangements",
       "Birthday and celebration assistance",
       "Corporate gathering options",
@@ -124,7 +125,7 @@ export const outlets: Outlet[] = [
     foodDrinksBody:
       "Explore shareable starters and pub food, North Indian favourites, Italian pasta, Asian dishes, Continental selections, main courses and desserts — with plenty of vegetarian food alongside non-veg favourites. Pair your meal with signature cocktails, classic cocktails, beers, spirits and mocktails, whether it is a quick round of after-work drinks or a long weekend evening.",
     eventsBody:
-      "Nightlife in HSR Layout comes alive at Stories with live music and live band performances, DJ nights, karaoke nights, sports screenings, themed parties and weekend events — from Friday and Saturday night events to relaxed Sunday sessions, on selected days.",
+      "Nightlife in HSR Layout comes alive at Stories every week: Ladies Night on Wednesday, Bollywood DJ Night on Friday and Bollytech on Saturday after 10 PM, plus live DJ nights and sports screenings on selected days.",
     celebrationsHeading: "Birthday and Corporate Parties at Stories HSR",
     celebrationsBody:
       "Planning a birthday party, birthday dinner, anniversary dinner, reunion, team dinner or office party in HSR Layout? Our team can assist with group seating, food and beverage packages, entertainment and customised arrangements, making Stories HSR a dependable corporate party venue in HSR Layout and a group party restaurant for friends and family.",
@@ -133,7 +134,7 @@ export const outlets: Outlet[] = [
       "Food",
       "Drinks",
       "Events",
-      "Live performances",
+      "DJ nights",
       "Celebrations",
       "Guest moments",
     ],
@@ -141,7 +142,7 @@ export const outlets: Outlet[] = [
       {
         question: "Where is Stories Bar and Kitchen HSR Layout located?",
         answer:
-          "Stories HSR is at 365, 365A & 366, Time Square, 6th Sector, HSR Layout, on 5th Main Road along the Ring Road service road — one of the easiest restaurants in HSR Layout Sector 6 to find, and a go-to among bars in HSR Layout for the neighbourhood.",
+          "Stories HSR is at 365, 5th Main Road, Sector 6, HSR Layout, Bengaluru 560102 — one of the easiest restaurants in HSR Layout Sector 6 to find, with parking space available, and a go-to among bars in HSR Layout for the neighbourhood.",
       },
       {
         question: "What are the timings of Stories HSR?",
@@ -151,12 +152,12 @@ export const outlets: Outlet[] = [
       {
         question: "How do I book a table at Stories HSR?",
         answer:
-          "Stories HSR table booking is quick: use the Book a Table button on this page to reserve online, or call or WhatsApp us on 080468 09320. For large groups and parties, we recommend booking in advance.",
+          "Stories HSR table booking is quick: use the Book a Table button on this page to reserve online, call us on 080468 09320 or WhatsApp us on 96069 54042. For large groups and parties, we recommend booking in advance.",
       },
       {
         question: "What is the Stories HSR contact number?",
         answer:
-          "You can reach Stories HSR on 080468 09320 by phone or WhatsApp, or email hsr@storiesbarandkitchen.com.",
+          "You can call Stories HSR on 080468 09320, WhatsApp us on 96069 54042, or email stories.hsr@eatrepeatindia.com.",
       },
       {
         question: "What is on the Stories HSR menu?",
@@ -171,7 +172,7 @@ export const outlets: Outlet[] = [
       {
         question: "What events happen at Stories HSR?",
         answer:
-          "Stories HSR events include live music, live bands, DJ nights, karaoke nights, sports screenings and themed weekend events on selected days. Check our Events page for what is coming up.",
+          "Every week there is Ladies Night on Wednesday, Bollywood DJ Night on Friday and Bollytech on Saturday after 10 PM, plus live DJ nights and sports screenings on selected days. Check our Events page for what is coming up.",
       },
       {
         question: "Can I host a birthday party or corporate party at Stories HSR?",
@@ -193,7 +194,7 @@ export const outlets: Outlet[] = [
     fullTitle: "Stories Bar & Kitchen – Nagarbhavi",
     tagline: "Where great flavours meet great company.",
     blurb:
-      "A warm family restaurant and bar in Nagarbhavi for family dining, friendly gatherings, live entertainment and celebrations.",
+      "A warm family restaurant and bar in Nagarbhavi with rooftop seating, live performances every weekend and room for celebrations.",
     indexBlurb:
       "A welcoming bar and restaurant in Nagarbhavi 2nd Stage for family meals, friendly gatherings, entertainment and special occasions.",
     suitableFor: [
@@ -204,7 +205,7 @@ export const outlets: Outlet[] = [
     ],
     seoTitle: "Stories Bar and Kitchen Nagarbhavi | Bar & Family Restaurant",
     seoDescription:
-      "Stories Nagarbhavi is a bar and family restaurant on 80 Feet Road, Nagarbhavi 2nd Stage, serving North Indian, Chinese, pizza and cocktails, with weekend events. Open till 1 AM.",
+      "Stories Nagarbhavi is a bar and family restaurant on 80 Feet Road, Nagarbhavi 2nd Stage, serving North Indian, Chinese, pizza and cocktails, with rooftop seating and live performances every weekend.",
     seoKeywords: [
       "Stories Bar and Kitchen Nagarbhavi",
       "Stories Nagarbhavi",
@@ -220,12 +221,12 @@ export const outlets: Outlet[] = [
       "corporate party venue in Nagarbhavi",
     ],
     address:
-      "857, 3rd Floor, C L Arcade, 2nd Stage, Near Vinayaka Layout, 80 Feet Main Road, Nagarbhavi, Bangalore",
+      "4th Floor, C L Arcade, 857, 80 Feet Main Road, Vinayaka Layout, 2nd Stage, Nagarbhavi, Bengaluru, Karnataka 560072",
     landmark: "",
     phone: "+918046809512",
     phoneDisplay: "080468 09512",
-    whatsapp: "+918046809512",
-    email: "nagarbhavi@storiesbarandkitchen.com",
+    whatsapp: "+919035659402",
+    email: "sngb.eriel@gmail.com",
     hours: "12 noon – 1 am daily",
     cuisines: [
       "Bar Food",
@@ -239,18 +240,21 @@ export const outlets: Outlet[] = [
     ],
     instagram: "https://www.instagram.com/storiesbar_nagarbhavi/",
     reservationUrl:
-      "https://widget.reservego.co/reserveOutlets/653e6e8416d6a2476004295f",
+      "https://widget.reservego.co/reserveOutlets/653e6e8416d6a2476004295f?source=9",
     introHeading: "Your Bar and Family Restaurant in Nagarbhavi",
     introBody:
       "Stories Bar & Kitchen, Nagarbhavi, brings together flavourful food, refreshing drinks and lively entertainment in a warm and welcoming atmosphere. Whether you are out for family dining, meeting friends for dinner or organising a special celebration, this multicuisine restaurant in Nagarbhavi, with its full bar, is designed to make every visit memorable.",
     aboutBody:
-      "Located on the third floor of C L Arcade on 80 Feet Road in Nagarbhavi 2nd Stage, Stories Nagarbhavi is a casual dining restaurant with a bar for families, couples, friends and colleagues. With good ambience, comfortable group seating and both veg and non-veg food, it suits relaxed lunches, Sunday dining, date nights and family weekend outings alike — which is why many guests rate it among the best family restaurants in Nagarbhavi.",
+      "Located on the fourth floor of C L Arcade on 80 Feet Road in Nagarbhavi 2nd Stage, Stories Nagarbhavi is a casual dining restaurant with a bar for families, couples, friends and colleagues. With open rooftop seating, comfortable group seating, valet parking and both veg and non-veg food, it suits relaxed lunches, Sunday dining, date nights and family weekend outings alike — which is why many guests rate it among the best family restaurants in Nagarbhavi.",
     whatToExpect: [
       "Family-friendly dining",
       "Comfortable seating for groups",
       "Vegetarian and non-vegetarian dishes",
       "Cocktails, beers, spirits and mocktails",
-      "Entertainment on selected days",
+      "Open rooftop seating",
+      "Live performances every Saturday and Sunday",
+      "Valet parking",
+      "Private parties",
       "Birthday and celebration support",
       "Corporate gathering options",
       "Group reservations",
@@ -259,16 +263,17 @@ export const outlets: Outlet[] = [
     foodDrinksBody:
       "From shareable starters, pub food and BBQ to North Indian curries, Chinese and Oriental food, Italian dishes, pizza and desserts, our menu has something for every mood — with plenty of vegetarian food alongside non-veg favourites. Pair it with signature cocktails, beers, spirits or refreshing mocktails.",
     eventsBody:
-      "Enjoy artist performances, DJ nights, music nights, Sunday experiences, festive celebrations and weekend events — Stories Nagarbhavi is one of the restaurants with entertainment that keeps nightlife in Nagarbhavi lively, from Friday and Saturday night events to family-friendly Sundays.",
+      "Enjoy live performances every Saturday and Sunday — Stories Nagarbhavi is one of the restaurants with entertainment that keeps weekends in Nagarbhavi lively, with open rooftop seating for the evening.",
     celebrationsHeading: "Birthday and Corporate Parties at Stories Nagarbhavi",
     celebrationsBody:
-      "Looking for celebration venues in Nagarbhavi? Celebrate birthdays, birthday dinners, anniversaries, reunions, team dinners, office parties and group occasions with customised arrangements based on availability and group size.",
+      "Looking for celebration venues in Nagarbhavi? Celebrate birthdays, birthday dinners, anniversaries, reunions, team dinners, office parties and private parties with customised arrangements based on availability and group size.",
     galleryCategories: [
       "Ambience",
       "Food",
       "Drinks",
       "Family gatherings",
-      "Music nights",
+      "Live performances",
+      "Rooftop",
       "Celebrations",
       "Guest experiences",
     ],
@@ -276,7 +281,7 @@ export const outlets: Outlet[] = [
       {
         question: "Where is Stories Bar and Kitchen Nagarbhavi located?",
         answer:
-          "Stories Nagarbhavi is at 857, 3rd Floor, C L Arcade, 2nd Stage, near Vinayaka Layout on 80 Feet Main Road — one of the most convenient restaurants in Nagarbhavi 2nd Stage and a favourite among pubs in Nagarbhavi.",
+          "Stories Nagarbhavi is on the 4th Floor of C L Arcade, 857, 80 Feet Main Road, Vinayaka Layout, 2nd Stage, Nagarbhavi, Bengaluru 560072 — one of the most convenient restaurants in Nagarbhavi 2nd Stage, with valet parking, and a favourite among pubs in Nagarbhavi.",
       },
       {
         question: "What are the timings of Stories Nagarbhavi?",
@@ -286,12 +291,12 @@ export const outlets: Outlet[] = [
       {
         question: "How do I book a table at Stories Nagarbhavi?",
         answer:
-          "For Stories Nagarbhavi table booking, use the Book a Table button on this page to reserve online, or call or WhatsApp us on 080468 09512. For families, large groups and parties, we recommend booking in advance.",
+          "For Stories Nagarbhavi table booking, use the Book a Table button on this page to reserve online, call us on 080468 09512 or WhatsApp us on 90356 59402. For families, large groups and parties, we recommend booking in advance.",
       },
       {
         question: "What is the Stories Nagarbhavi contact number?",
         answer:
-          "You can reach Stories Nagarbhavi on 080468 09512 by phone or WhatsApp, or email nagarbhavi@storiesbarandkitchen.com.",
+          "You can call Stories Nagarbhavi on 080468 09512, WhatsApp us on 90356 59402, or email sngb.eriel@gmail.com.",
       },
       {
         question: "What is on the Stories Nagarbhavi menu?",
@@ -301,12 +306,12 @@ export const outlets: Outlet[] = [
       {
         question: "Is Stories Nagarbhavi good for families?",
         answer:
-          "Yes. It is a family-friendly restaurant with comfortable group seating and both vegetarian and non-vegetarian food, and it is a popular spot for Sunday dining and family weekend outings.",
+          "Yes. It is a family-friendly restaurant with comfortable group seating, open rooftop seating and both vegetarian and non-vegetarian food, and it is a popular spot for family weekend outings.",
       },
       {
         question: "What events happen at Stories Nagarbhavi?",
         answer:
-          "Stories Nagarbhavi events include artist performances, DJ nights, music nights, Sunday experiences and festive celebrations on selected days. Check our Events page for the latest schedule.",
+          "Stories Nagarbhavi has live performances every Saturday and Sunday. Check our Events page for the latest schedule.",
       },
       {
         question: "Can I host a birthday party or corporate party at Stories Nagarbhavi?",
@@ -330,16 +335,16 @@ export const outlets: Outlet[] = [
     blurb:
       "A vibrant bar and restaurant in Rajajinagar offering flavourful food, signature cocktails and energetic evenings.",
     indexBlurb:
-      "A vibrant bar and restaurant on West of Chord Road offering flavourful food, refreshing drinks, music and sports screenings.",
+      "A vibrant fine dining bar and restaurant on Chord Road offering flavourful food, refreshing drinks, DJ nights and every match on screen.",
     suitableFor: [
       "Lunches",
       "Evening outings",
-      "Music nights",
+      "Match screenings",
       "Group gatherings",
     ],
     seoTitle: "Stories Bar and Kitchen Rajajinagar | Bar, Pub & Restaurant",
     seoDescription:
-      "Stories Rajajinagar is a bar and restaurant on West of Chord Road serving North Indian, Chinese, seafood and pizza, with cocktails, DJ nights and sports screenings. Open till 1 AM.",
+      "Stories Rajajinagar is a bar and restaurant on Chord Road serving North Indian, Chinese, seafood and pizza, with cocktails, weekend DJ nights and every match screened. Open till 1 AM.",
     seoKeywords: [
       "Stories Bar and Kitchen Rajajinagar",
       "Stories Rajajinagar",
@@ -347,19 +352,19 @@ export const outlets: Outlet[] = [
       "bars in Rajajinagar",
       "pubs in Rajajinagar",
       "bar and restaurant in Rajajinagar",
-      "restaurants on West of Chord Road",
+      "restaurants on Chord Road Rajajinagar",
       "seafood restaurant in Rajajinagar",
       "pubs with sports screening in Rajajinagar",
       "cocktails in Rajajinagar",
       "birthday party restaurant in Rajajinagar",
       "corporate party venue in Rajajinagar",
     ],
-    address: "77, 1st R Block, West of Chord Road, Rajajinagar, Bangalore",
+    address: "4th Floor, 77, Chord Road, 1st R Block, Rajajinagar, Yeswanthpur, Bengaluru, Karnataka 560010",
     landmark: "",
     phone: "+918046809322",
     phoneDisplay: "080468 09322",
-    whatsapp: "+918046809322",
-    email: "rajajinagar@storiesbarandkitchen.com",
+    whatsapp: "+919606085477",
+    email: "sypr.gm@eatrepeatindia.com",
     hours: "12 noon – 1 am daily",
     cuisines: [
       "Bar Food",
@@ -372,27 +377,28 @@ export const outlets: Outlet[] = [
     ],
     instagram: "https://www.instagram.com/storiesbar_rajajinagar/",
     reservationUrl:
-      "https://widget.reservego.co/reserveOutlets/653e6e8316d6a247600428d4",
+      "https://widget.reservego.co/reserveOutlets/653e6e8316d6a247600428d4?source=9",
     introHeading: "A Vibrant Bar and Restaurant in Rajajinagar",
     introBody:
       "Stories Bar & Kitchen, Rajajinagar, is a destination for relaxed dining, refreshing drinks, music and energetic evenings. Visit this multicuisine restaurant in Rajajinagar for lunch, after-work drinks, weekend entertainment or a celebration with your favourite people — the kitchen and bar stay open till 1 AM every day.",
     aboutBody:
-      "Located at 77, 1st R Block on West of Chord Road, Stories Rajajinagar offers a vibrant yet comfortable setting for casual dining, group outings and celebrations. With good ambience, veg and non-veg food and a full bar, it works as a family restaurant at lunch, a date night spot for couples and an evening hangout for friends — and many guests count it among the best pubs in Rajajinagar.",
+      "Located on the 4th floor at 77, Chord Road, 1st R Block, Stories Rajajinagar is a fine dining space for casual dining, group outings and celebrations. With valet parking, veg and non-veg food and a full bar, it works as a family restaurant at lunch, a date night spot for couples and an evening hangout for friends — and many guests count it among the best pubs in Rajajinagar.",
     whatToExpect: [
       "Contemporary and comfortable ambience",
       "Vegetarian and non-vegetarian dishes",
       "Cocktails, beers, spirits and mocktails",
-      "Music and entertainment on selected days",
+      "Every match screened",
+      "DJ nights, usually on weekends",
+      "Valet parking",
       "Group reservations",
       "Celebration arrangements",
       "Corporate gathering support",
-      "Seasonal experiences",
     ],
     foodDrinksHeading: "North Indian, Chinese, Seafood and Pizza in Rajajinagar",
     foodDrinksBody:
       "Begin with shareable starters and pub food, explore North Indian food, Chinese dishes, seafood, Italian favourites and pizza, and finish with desserts — with plenty of vegetarian food alongside non-veg favourites. Pair your meal with signature cocktails, beers, spirits and mocktails.",
     eventsBody:
-      "Discover DJ nights, music nights, themed evenings and seasonal celebrations, plus sports screenings — including cricket and big-match screenings on selected days. It is one of the music restaurants and pubs with sports screening that shape nightlife in Rajajinagar, with Friday and Saturday night events and relaxed Sundays.",
+      "All matches are screened here regularly, and there are regular DJ nights, usually on weekends — it is one of the pubs with sports screening that shape nightlife in Rajajinagar.",
     celebrationsHeading: "Birthday and Corporate Parties at Stories Rajajinagar",
     celebrationsBody:
       "Our team can assist with birthday parties, birthday dinners, anniversary dinners, reunions, team dinners, office parties and corporate gatherings — making Stories Rajajinagar an easy choice for a group party restaurant in Rajajinagar.",
@@ -409,7 +415,7 @@ export const outlets: Outlet[] = [
       {
         question: "Where is Stories Bar and Kitchen Rajajinagar located?",
         answer:
-          "Stories Rajajinagar is at 77, 1st R Block, West of Chord Road, Rajajinagar — one of the most central restaurants on West of Chord Road and an easy pick among bars in Rajajinagar.",
+          "Stories Rajajinagar is on the 4th Floor, 77, Chord Road, 1st R Block, Rajajinagar, Bengaluru 560010 — with valet parking, and an easy pick among bars in Rajajinagar.",
       },
       {
         question: "What are the timings of Stories Rajajinagar?",
@@ -419,12 +425,12 @@ export const outlets: Outlet[] = [
       {
         question: "How do I book a table at Stories Rajajinagar?",
         answer:
-          "For Stories Rajajinagar table booking, use the Book a Table button on this page to reserve online, or call or WhatsApp us on 080468 09322. For large groups, match nights and parties, we recommend booking in advance.",
+          "For Stories Rajajinagar table booking, use the Book a Table button on this page to reserve online, call us on 080468 09322 or WhatsApp us on 96060 85477. For large groups, match nights and parties, we recommend booking in advance.",
       },
       {
         question: "What is the Stories Rajajinagar contact number?",
         answer:
-          "You can reach Stories Rajajinagar on 080468 09322 by phone or WhatsApp, or email rajajinagar@storiesbarandkitchen.com.",
+          "You can call Stories Rajajinagar on 080468 09322, WhatsApp us on 96060 85477, or email sypr.gm@eatrepeatindia.com.",
       },
       {
         question: "What is on the Stories Rajajinagar menu?",
@@ -434,12 +440,12 @@ export const outlets: Outlet[] = [
       {
         question: "Does Stories Rajajinagar screen cricket and other sports?",
         answer:
-          "Yes. We host sports screenings, including cricket and other big matches, on selected days. Follow our Events page or Instagram for match screening announcements.",
+          "Yes. All matches are screened regularly, including cricket. Follow our Events page or Instagram for match announcements.",
       },
       {
         question: "What events happen at Stories Rajajinagar?",
         answer:
-          "Stories Rajajinagar events include DJ nights, music nights, themed evenings, sports screenings and seasonal celebrations on selected days.",
+          "Stories Rajajinagar screens all matches regularly and has regular DJ nights, usually on weekends.",
       },
       {
         question: "Can I host a birthday party or corporate party at Stories Rajajinagar?",

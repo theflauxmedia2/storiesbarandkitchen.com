@@ -20,7 +20,7 @@ import { createPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = createPageMetadata({
   title: "Events, Birthday & Corporate Parties",
   description:
-    "Live music, DJ nights, karaoke and sports screenings, plus birthday and corporate party venues in Bengaluru — Stories Bar & Kitchen in HSR Layout, Nagarbhavi and Rajajinagar.",
+    "DJ nights, Ladies Night, live performances and match screenings, plus birthday and corporate party venues in Bengaluru — Stories Bar & Kitchen in HSR Layout, Nagarbhavi and Rajajinagar.",
   path: "/events",
   keywords: [
     "restaurants for corporate parties in Bangalore",
@@ -83,12 +83,11 @@ export default function EventsPage() {
           items={[
             "Live Music",
             "DJ Nights",
-            "Karaoke",
-            "Sports Screenings",
-            "Themed Parties",
+            "Ladies Night",
+            "Bollytech",
+            "Match Screenings",
             "Birthdays",
             "Corporate Nights",
-            "Sundowners",
           ]}
           duration={40}
         />
