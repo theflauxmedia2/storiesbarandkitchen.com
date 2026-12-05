@@ -134,7 +134,8 @@ export default function Navbar() {
         </nav>
       </motion.header>
 
-      {/* Full-screen editorial menu */}
+      {/* Full-screen editorial menu. WHY z-40: the header (z-50) is its own stacking context, so the overlay must sit
+          below it for the logo and the close button to stay visible and tappable while the menu is open. */}
       <AnimatePresence>
         {open && (
           <motion.div
@@ -142,7 +143,7 @@ export default function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.35, ease: "easeOut" }}
-            className="fixed inset-0 z-[60] flex flex-col overflow-y-auto bg-background/97 backdrop-blur-2xl xl:hidden"
+            className="fixed inset-0 z-40 flex flex-col overflow-y-auto bg-background/97 backdrop-blur-2xl xl:hidden"
           >
             <div
               className="pointer-events-none absolute inset-0 hero-wash opacity-60"

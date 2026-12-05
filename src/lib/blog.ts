@@ -85,3 +85,10 @@ export function getBlogPost(slug: string) {
 
 export const postPath = (p: BlogPost) => (p.outlet ? `/locations/${p.outlet}/blog/${p.slug}/` : `/blog/${p.slug}/`);
 export const postsFor = (outletSlug: string) => blogPosts.filter((p) => p.outlet === outletSlug);
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+// "2026-12-05" -> "5 December 2026". Built by hand: toLocaleDateString differs between Node and browsers.
+export const formatDate = (iso: string) => {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+};

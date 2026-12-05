@@ -11,8 +11,8 @@ import Reveal from "@/components/Reveal";
 import { ButtonLink } from "@/components/Button";
 import BreadcrumbJsonLd, { locationTrail } from "@/components/BreadcrumbJsonLd";
 import { getOutletBySlug, outlets } from "@/data/outlets";
-import Link from "next/link";
-import { postPath, postsFor } from "@/lib/blog";
+import PostCard from "@/components/PostCard";
+import { postsFor } from "@/lib/blog";
 import { brandImagery, outletImagery } from "@/data/imagery";
 import { getOutletGalleryImages } from "@/lib/gallery";
 import { mapsDirectionsUrl } from "@/lib/maps";
@@ -426,16 +426,17 @@ export default async function LocationPage({
         {/* This outlet's own journal posts (D-28); hidden until the first one exists. */}
         {postsFor(outlet.slug).length > 0 && (
           <section className="border-t border-line section-pad">
-            <div className="container-site max-w-3xl">
-              <p className="eyebrow mb-5">From the journal</p>
-              <ul className="space-y-6">
-                {postsFor(outlet.slug).slice(0, 3).map((p) => (
-                  <li key={p.slug}>
-                    <Link href={postPath(p)} className="font-display text-2xl text-foreground hover:underline hover:underline-offset-4">{p.title}</Link>
-                    <p className="mt-2 text-base leading-relaxed text-muted">{p.description}</p>
-                  </li>
-                ))}
-              </ul>
+            <div className="container-site">
+              <div className="max-w-4xl">
+                <p className="eyebrow mb-8">From the journal</p>
+                <ul className="space-y-12">
+                  {postsFor(outlet.slug).slice(0, 3).map((p) => (
+                    <li key={p.slug}>
+                      <PostCard post={p} level="h3" />
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </section>
         )}
