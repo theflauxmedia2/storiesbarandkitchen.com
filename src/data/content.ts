@@ -403,6 +403,7 @@ export const footerContent = {
     { href: "/food-and-drinks", label: "Menu" },
     { href: "/events", label: "Events" },
     { href: "/gallery", label: "Gallery" },
+    { href: "/blog/", label: "Blog" },
     { href: "/contact", label: "Contact" },
     { href: "/contact#book-a-table", label: "Book a Table" },
   ],
