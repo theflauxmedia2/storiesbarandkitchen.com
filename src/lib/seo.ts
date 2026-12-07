@@ -55,8 +55,9 @@ export function createPageMetadata({
   const url = absoluteUrl(path);
   const ogImage = {
     url: image.url,
-    width: image.width ?? DEFAULT_OG_IMAGE.width,
-    height: image.height ?? DEFAULT_OG_IMAGE.height,
+    // The default's size is known; another photo's isn't, so don't claim 447×447 for it.
+    width: image.width ?? (image.url === DEFAULT_OG_IMAGE.url ? DEFAULT_OG_IMAGE.width : undefined),
+    height: image.height ?? (image.url === DEFAULT_OG_IMAGE.url ? DEFAULT_OG_IMAGE.height : undefined),
     alt: image.alt ?? DEFAULT_OG_IMAGE.alt,
   };
 

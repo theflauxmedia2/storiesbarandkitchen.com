@@ -21,7 +21,7 @@ const find = async (params: Props["params"]) => {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await find(params);
   if (!post) return {};
-  return createPageMetadata({ title: post.title, description: post.description, path: postPath(post), keywords: post.keywords });
+  return createPageMetadata({ title: post.title, description: post.description, path: postPath(post), keywords: post.keywords, image: { url: post.image, alt: post.imageAlt } });
 }
 export default async function Page({ params }: Props) {
   const post = await find(params);

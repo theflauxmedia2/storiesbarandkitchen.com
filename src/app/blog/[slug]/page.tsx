@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = brandPosts().find((p) => p.slug === slug);
   if (!post) return {};
-  return createPageMetadata({ title: post.title, description: post.description, path: postPath(post), keywords: post.keywords });
+  return createPageMetadata({ title: post.title, description: post.description, path: postPath(post), keywords: post.keywords, image: { url: post.image, alt: post.imageAlt } });
 }
 export default async function Page({ params }: Props) {
   const { slug } = await params;
