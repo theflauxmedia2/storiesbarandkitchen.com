@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { BlogButton, Linked } from "@/components/BlogBits";
 import { ButtonLink } from "@/components/Button";
 import { outlets } from "@/data/outlets";
 import { blogPosts, formatDate, postPath, type BlogPost } from "@/lib/blog";
@@ -52,18 +53,20 @@ export default function PostView({ post }: { post: BlogPost }) {
                   <section key={s.heading} className="border-t border-line pt-6">
                     <h2 className="font-display text-2xl text-foreground md:text-3xl">{s.heading}</h2>
                     <div className="mt-4 max-w-[37rem] space-y-4 text-base leading-relaxed text-muted md:text-lg">
-                      {s.paragraphs.map((t) => <p key={t}>{t}</p>)}
+                      {s.paragraphs.map((t) => <p key={t}><Linked text={t} /></p>)}
                     </div>
                     {s.list && (
                       <ul className="mt-4 max-w-[37rem] list-disc space-y-2 pl-5 text-base leading-relaxed text-muted marker:text-accent md:text-lg">
-                        {s.list.map((t) => <li key={t}>{t}</li>)}
+                        {s.list.map((t) => <li key={t}><Linked text={t} /></li>)}
                       </ul>
                     )}
+                    <BlogButton button={s.button} />
                   </section>
                 ))}
               </div>
               <div className="mt-12 flex flex-wrap gap-4">
-                {outlet && <ButtonLink href={outlet.reservationUrl} external>Book a table at Stories {outlet.name}</ButtonLink>}
+                {/* The last section may already end with a booking button (D-55): don't show two in a row. */}
+                {outlet && !post.sections.slice(-1).some((s) => s.button?.url.includes("reservego.co")) && <ButtonLink href={outlet.reservationUrl} external>Book a table at Stories {outlet.name}</ButtonLink>}
                 <ButtonLink href="/blog/" variant="secondary">All journal posts</ButtonLink>
               </div>
               {more.length > 0 && (

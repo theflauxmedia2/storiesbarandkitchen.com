@@ -12,6 +12,8 @@ Copy an existing post and change:
 - `image` (a file under `public/`) and `imageAlt`.
 - `keywords` — a list of phrases.
 - `sections` — each `{ "heading": "…", "paragraphs": ["…"], "list": ["…"] }` (`list` optional).
+  A section may also have `"button": { "label": "Book a table", "url": "https://…" }` (https only), shown under its text.
+  Bare web addresses in the text become links.
 
 Optional `"outlet": "hsr-layout" | "nagarbhavi" | "rajajinagar"` — the post is about that outlet only (never a name-swapped copy of another post).
 
