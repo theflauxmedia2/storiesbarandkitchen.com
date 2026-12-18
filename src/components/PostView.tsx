@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { BlogButton, Linked } from "@/components/BlogBits";
+import { BlogButtons, Linked } from "@/components/BlogBits";
 import { ButtonLink } from "@/components/Button";
 import { outlets } from "@/data/outlets";
 import { blogPosts, formatDate, postPath, type BlogPost } from "@/lib/blog";
@@ -60,13 +60,13 @@ export default function PostView({ post }: { post: BlogPost }) {
                         {s.list.map((t) => <li key={t}><Linked text={t} /></li>)}
                       </ul>
                     )}
-                    <BlogButton button={s.button} />
+                    <BlogButtons buttons={s.buttons} />
                   </section>
                 ))}
               </div>
               <div className="mt-12 flex flex-wrap gap-4">
                 {/* The last section may already end with a booking button (D-55): don't show two in a row. */}
-                {outlet && !post.sections.slice(-1).some((s) => s.button?.url.includes("reservego.co")) && <ButtonLink href={outlet.reservationUrl} external>Book a table at Stories {outlet.name}</ButtonLink>}
+                {outlet && !post.sections.slice(-1).some((s) => s.buttons?.some((b) => b.url.includes("reservego.co"))) && <ButtonLink href={outlet.reservationUrl} external>Book a table at Stories {outlet.name}</ButtonLink>}
                 <ButtonLink href="/blog/" variant="secondary">All journal posts</ButtonLink>
               </div>
               {more.length > 0 && (
